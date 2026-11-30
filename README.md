@@ -6,8 +6,8 @@ API REST construida con **FastAPI** y conectada a **PostgreSQL en Supabase** med
 * **Desarrollado por:** Julio 
 
 ## Enlaces del proyecto
-* **API (despliegue / local):** `[Añade aquí la URL de tu API desplegada, ej. https://tu-api.onrender.com]` — En local: `http://127.0.0.1:8000` (Documentación interactiva en `/docs`)
-* **Frontend:** `[Añade aquí el enlace a tu frontend si ya lo tienes desplegado o en otro repo]`
+* **API (despliegue / local):** https://micuartaapp.onrender.com/docs#/ — En local: http://127.0.0.1:8000/docs 
+* **Frontend:** https://menagerie-mosaic-manager.lovable.app/
 
 ## Endpoints principales
 * `GET /` — Mensaje de bienvenida.
